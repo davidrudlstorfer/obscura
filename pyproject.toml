@@ -11,7 +11,8 @@ authors = [{ name = "David Rudlstorfer" }]
 maintainers = [{ name = "David Rudlstorfer" }]
 description = "A quick start Python skeleton with many amenities"
 readme = "README.md"
-license = {file = "LICENSE.md"}
+license = "MIT"
+license-files = ["LICENSE.md"]
 keywords = ["Skeleton", "Documentation", "CICD", "Testing", "Pre-Commit"]
 classifiers = ["Programming Language :: Python :: 3.13"]
 
